@@ -20,6 +20,9 @@ namespace ejecucion
             ls.buscar("Carlos");
 
             ls.mostrar();
+            ls.eliminar("Anthony");
+            Console.WriteLine("--------------------");
+            ls.mostrar();
 
            
 

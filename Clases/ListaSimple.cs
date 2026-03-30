@@ -61,5 +61,34 @@ namespace Clases
             Console.WriteLine("ELEMENTO NO ENCONTRADO");
 
         }
+        public void eliminar(string busqueda)
+        {
+            NODO temp = primero;
+            NODO Ant = null;
+            while (temp != null)
+            {
+                if (temp.dato.ToLower() == busqueda.ToLower())
+                {
+                    //eliminar(descolar)
+                    if(Ant == null)//primero==temp
+                    {
+                        primero = temp.sig;
+                    
+                    }else
+                    {
+                        Ant.sig = temp.sig; 
+
+                    }
+                    
+                    return;
+                }
+                temp = temp.sig;
+
+            }
+            Ant = temp;
+            temp = temp.sig;
+            Console.WriteLine("ELEMENTO NO ENCONTRADO");
+
+        }
     }
 }
